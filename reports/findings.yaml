@@ -1,8 +1,4 @@
-# MP234 findings --- fill in every value, keep every key.
-# The marking tool reads this file. Write null only where the comment says so.
-# Use the exact column names and group values from your data files.
-
-group_id: "G064"          # your group id, e.g. "G042"
+group_id: "G064"
 problem_id: "MP234"
 
 data_issues:
@@ -33,13 +29,13 @@ data_issues:
   spelling_variants:
     present: true
     column: furnishing
-    true_levels: 3    
+    true_levels: 3
 
 tracking:
   experiment_name: mp234-pg-rent
   best_run_id: 81a9cd73f8444e98b7f8fd62b9bda90e
   registered_model_name: mp234-rent-model
-  champion_version: 1
+  champion_version: 2
 
 monitoring:
   psi:
