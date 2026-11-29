@@ -4,11 +4,9 @@
 
 ## Team
 
-| Name | Enrolment No. | GitHub |
-|---|---|---|
 | Raunak Jha | S24CSEU1136 | raunakjha13 |
-| Devansh Rawat | S24CSEU1140 | TBD |
-| Praveek Srivastava | S24CSEU1134 | TBD |
+| Devansh Rawat | S24CSEU1140 | -----------------|
+| Praveek Srivastava | S24CSEU1134 | Ken-Kaneki-09 |
 | Devraj Rana Singh | S24CSEU0821 | DevrajRana01 |
 
 ## Client
